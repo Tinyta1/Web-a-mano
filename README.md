@@ -58,7 +58,7 @@ Contrasta con el resto por ser oscura. Tiene una foto mía y enlaces a diferente
 
 ## Componentes y estilos (CSS)
 
-Todo el maquetado está hecho con flexbox en lugar de grid, para tener más libertad en la composición.
+La mayoría del maquetado está hecho con flexbox en lugar de grid, para tener más libertad en la composición.
 
 En el encabezado uso `display: flex`, `flex-direction`, `position`, `gap` y mucho `padding` para organizar los elementos.
 
